@@ -1,0 +1,42 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+.env.*  # any other env files
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# HuggingFace / Transformers cache
+~/.cache/huggingface/
+*.safetensors
+*.bin
+*.json
+*.model
+
+# LangChain / RAG persistent stores
+chroma_db/
+faiss_index/
+*.db
+
+# Output files
+finetuning_data.json
+create_res_output.json
+*.txt
+*.csv
+
+# IDE / Editor configs
+.vscode/
+.idea/
+*.iml
